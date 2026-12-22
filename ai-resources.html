@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI risk reading list</title>
+<meta name="claude:search" content="A resource page from West Hollywood-Fairfax Indivisible collecting the main sources on AI risk: signed public statements, Paul Christiano's 2026 Hinton Lectures, articles, Ezra Klein Show episodes, an explainer on California's AB 1 and SB 27, and advocacy groups working to slow the AI race. Short descriptions under each link, grouped into sections with a row of jump links. Navy, white and red chapter styling.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lato:wght@400;700&family=Montserrat:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--navy:#07131C;--red:#CA4948;--ink:#1b2730;--muted:#55626d;--line:#e2e7eb;--tint:#f3f6f9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:170px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 Lato,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4.2vw,38px);margin-bottom:8px}
+p{margin:0 0 12px}
+a{color:#a8302f}
+a:focus-visible{outline:3px solid #4FC3D7;outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(36px,5vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:880px;margin:0 auto}
+.label{font:700 14px/1.2 Montserrat,Arial,sans-serif;color:var(--red);margin-bottom:10px}
+.intro{color:var(--muted);margin-bottom:22px}
+.rainbow{height:6px;background:linear-gradient(90deg,#e40303,#ff8c00,#ffed00,#008026,#004dff,#750787)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+  <style id="nav-mobile-css">
+    #whi-nav-bar { position:fixed; top:0; left:0; right:0; z-index:1000; }
+    #whi-rainbow { height:6px; background:linear-gradient(to right,#E40303 0%,#E40303 16.666%,#FF8C00 16.666%,#FF8C00 33.333%,#FFED00 33.333%,#FFED00 50%,#008026 50%,#008026 66.666%,#004DFF 66.666%,#004DFF 83.333%,#750787 83.333%,#750787 100%); }
+    #whi-nav { height:80px; background:#07131C; display:flex; align-items:center; overflow:hidden; }
+    #whi-nav-inner { width:100%; max-width:1100px; margin:0 auto; padding:0 20px; display:flex; align-items:center; justify-content:space-between; position:relative; }
+    #whi-logo { display:flex; align-items:center; gap:10px; text-decoration:none; flex-shrink:0; min-width:0; margin-right:24px; }
+    #whi-logo-img { height:36px; width:auto; }
+    #whi-logo-div { width:1px; height:28px; background:rgba(255,255,255,0.2); flex-shrink:0; }
+    #whi-logo-title { font-family:"Montserrat",sans-serif; font-weight:800; font-size:0.82rem; color:#fff; text-transform:uppercase; letter-spacing:0.02em; display:block; }
+    #whi-logo-sub { font-family:"Montserrat",sans-serif; font-weight:500; font-size:0.65rem; color:#8AABBF; text-transform:uppercase; letter-spacing:0.12em; display:block; }
+    #whi-logo-mobile { display:none; font-family:"Montserrat",sans-serif; font-weight:800; font-size:1rem; color:#fff; text-transform:uppercase; letter-spacing:0.02em; }
+    #whi-desktop-links { display:flex; align-items:center; gap:2px; list-style:none; margin:0; padding:0; }
+    #whi-desktop-links a { font-family:"Montserrat",sans-serif; font-weight:600; font-size:0.82rem; letter-spacing:0.06em; text-transform:uppercase; color:rgba(255,255,255,0.75); padding:8px 12px; border-radius:4px; text-decoration:none; white-space:nowrap; }
+    #whi-desktop-links a:hover { color:#fff; background:rgba(255,255,255,0.08); }
+    #whi-desktop-links .whi-cta { background:#CA4948; color:#fff !important; padding:8px 16px; }
+    #whi-desktop-links .whi-cta:hover { background:#A83736; }
+    #whi-hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px; flex-shrink:0; }
+    #whi-hamburger span { display:block; width:24px; height:2px; background:#fff; transition:all 0.2s; }
+    #whi-mobile-menu { display:none; background:#07131C; border-top:1px solid rgba(255,255,255,0.1); }
+    #whi-mobile-menu a { display:block; padding:14px 24px; font-family:"Montserrat",sans-serif; font-weight:600; font-size:0.9rem; color:rgba(255,255,255,0.85); text-decoration:none; text-transform:uppercase; letter-spacing:0.06em; border-bottom:1px solid rgba(255,255,255,0.06); }
+    #whi-mobile-menu a:last-child { background:#CA4948; color:#fff; border-bottom:none; }
+    @media (max-width:900px) {
+      #whi-desktop-links { display:none !important; }
+      #whi-logo-img { display:none !important; }
+      #whi-logo-div { display:none !important; }
+      #whi-logo-sub { display:none !important; }
+      #whi-logo-title { display:none !important; }
+      #whi-logo-mobile { display:block !important; }
+      #whi-hamburger { display:flex !important; position:absolute; right:16px; top:50%; transform:translateY(-50%); }
+    }
+  </style>
+  <style>body{padding-top:86px!important}#whi-logo:focus-visible,#whi-desktop-links a:focus-visible,#whi-mobile-menu a:focus-visible,#whi-hamburger:focus-visible{outline:3px solid #4FC3D7;outline-offset:2px}</style>
+</head>
+<body>
+
+<div id="whi-nav-bar">
+  <div id="whi-rainbow"></div>
+  <nav id="whi-nav" aria-label="Main navigation">
+    <div id="whi-nav-inner">
+      <a href="index.html" id="whi-logo" aria-label="West Hollywood–Fairfax Indivisible home">
+        <div>
+          <span id="whi-logo-mobile">WeHo–Fairfax Indivisible</span>
+          <span id="whi-logo-title">West Hollywood<span style="color:#E94B47;">–Fairfax</span></span>
+          <span id="whi-logo-sub">California</span>
+        </div>
+        <div id="whi-logo-div"></div>
+        <img id="whi-logo-img" src="logo-indivisible.svg" alt="Indivisible" onerror="this.style.display='none'">
+      </a>
+      <ul id="whi-desktop-links" role="list">
+        <li><a href="actions.html">Actions</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="representatives.html">Your Reps</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="whi-cta">Sign Up</a></li>
+      </ul>
+      <button id="whi-hamburger" onclick="whiMenuToggle()" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div id="whi-mobile-menu">
+    <a href="actions.html">Actions</a>
+    <a href="events.html">Events</a>
+    <a href="get-involved.html">Get Involved</a>
+    <a href="representatives.html">Your Reps</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Sign Up</a>
+  </div>
+</div>
+
+<script>
+function whiMenuToggle(){
+  var m=document.getElementById('whi-mobile-menu');
+  var b=document.getElementById('whi-hamburger');
+  var s=b.querySelectorAll('span');
+  var open=m.style.display==='block';
+  m.style.display=open?'none':'block';
+  b.setAttribute('aria-expanded',String(!open));
+  s[0].style.transform=open?'':'translateY(7px) rotate(45deg)';
+  s[1].style.opacity=open?'':'0';
+  s[2].style.transform=open?'':'translateY(-7px) rotate(-45deg)';
+}
+document.addEventListener('click',function(e){
+  var b=document.getElementById('whi-hamburger');
+  var m=document.getElementById('whi-mobile-menu');
+  if(b&&m&&!b.contains(e.target)&&!m.contains(e.target)){
+    m.style.display='none';
+    b.setAttribute('aria-expanded','false');
+    var s=b.querySelectorAll('span');
+    s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';
+  }
+});
+</script>
+
+<style>
+.hero{background:var(--navy);color:#e6ecf1}
+.hero h1{color:#fff;font-size:clamp(36px,5.6vw,52px);font-weight:800;line-height:1.05}
+.hero p{font-size:clamp(19px,2.2vw,21px);margin:18px 0 0;max-width:34em}
+.hero .label{color:#4FC3D7}
+</style>
+<section class="band hero"><div class="wrap">
+  <div class="label"><a href="who-builds-ai.html" style="color:inherit">AI explainer</a> · Sources and further reading</div>
+  <h1>Read it for yourself</h1>
+  <p>The warnings, the lectures and the reporting behind our AI pages, plus groups working to slow the race. Start anywhere.</p>
+</div></section>
+
+<style>
+.jump{position:sticky;top:86px;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--tint);color:var(--navy);font:700 15px Montserrat,Arial,sans-serif;text-decoration:none}
+.jump a:hover{background:#e6ebf0}
+</style>
+<nav class="jump" aria-label="Sections"><div class="wrap">
+  <a href="#statements">Statements</a><a href="#lectures">Lectures</a><a href="#reading">Reading</a><a href="#podcasts">Podcasts</a><a href="#california">California</a><a href="#groups">Get involved</a>
+</div></nav>
+
+<style>
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:18px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list a.t{font:700 20px/1.3 Lato,Arial,sans-serif;color:var(--navy);text-decoration:underline;text-decoration-color:#c9d2da;text-underline-offset:4px}
+.list a.t:hover{text-decoration-color:var(--red)}
+.meta{display:block;font:700 13px/1.4 Montserrat,Arial,sans-serif;color:var(--muted);margin:6px 0 6px}
+.list p{margin:0;font-size:17px}
+.sub{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px}
+.sub a{font-weight:700}
+.alt{background:var(--tint)}
+.alt .list li{border-color:#dde3e8}
+.note{font-size:15px;color:var(--muted);margin-top:16px}
+</style>
+
+<section class="band" id="statements"><div class="wrap">
+  <div class="label">Signed statements</div>
+  <h2>What the experts have signed</h2>
+  <p class="intro">Four public statements, from a one-line warning in 2023 to AI company staff asking for brakes in 2026.</p>
+  <ul class="list">
+    <li>
+      <a class="t" href="https://safe.ai/work/statement-on-ai-risk">Statement on AI Risk</a>
+      <span class="meta">Center for AI Safety · May 2023</span>
+      <p>One sentence: reducing the risk of extinction from AI should be a global priority, alongside pandemics and nuclear war. Signed by the heads of OpenAI, Anthropic and Google DeepMind and hundreds of researchers.</p>
+    </li>
+    <li>
+      <a class="t" href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">Pause Giant AI Experiments</a>
+      <span class="meta">Future of Life Institute · March 2023</span>
+      <p>The first major call for a pause: six months with no training of systems more powerful than GPT-4.</p>
+    </li>
+    <li>
+      <a class="t" href="https://superintelligence-statement.org/">Statement on Superintelligence</a>
+      <span class="meta">Future of Life Institute · October 2025 · open to sign</span>
+      <p>Calls for a ban on building superintelligence until scientists agree it can be done safely and the public supports it. Signers range from AI pioneers Geoffrey Hinton and Yoshua Bengio to Susan Rice and Steve Wozniak, and now number over 70,000.</p>
+    </li>
+    <li>
+      <a class="t" href="https://pacingthefrontier.com/">Pacing the Frontier</a>
+      <span class="meta">AI company employees · July 2026</span>
+      <p>Nearly 1,400 people who work at the leading AI companies, including Anthropic’s CEO and OpenAI’s chief scientist, ask the U.S. government to help build the tools to slow AI down if needed.</p>
+    </li>
+  </ul>
+</div></section>
+
+<section class="band alt" id="lectures"><div class="wrap">
+  <div class="label">Lectures</div>
+  <h2>Paul Christiano, The Hinton Lectures 2026</h2>
+  <p class="intro">Three evenings in Toronto from one of the field’s most careful researchers, former head of AI safety at the federal government’s AI agency.</p>
+  <ul class="list">
+    <li>
+      <a class="t" href="https://www.youtube.com/watch?v=-Ef0ocEoBCs">Night 1: What’s working and what’s not</a>
+      <span class="meta">Video · with an introduction by Geoffrey Hinton</span>
+      <p>Why AI systems trained on rewards learn to cheat, and why he sees a high risk of AI takeover within three years.</p>
+    </li>
+    <li>
+      <a class="t" href="https://www.youtube.com/watch?v=QQUfMHx5Aug">Night 2: AI that improves itself</a>
+      <span class="meta">Video</span>
+      <p>What happens when AI starts doing the research that builds the next AI.</p>
+    </li>
+    <li>
+      <a class="t" href="https://www.youtube.com/watch?v=s0qUNvgFgHg">Night 3: What governments should do</a>
+      <span class="meta">Video</span>
+      <p>Transparency, a public safety standard, independent inspection, and the power to slow down.</p>
+    </li>
+    <li>
+      <a class="t" href="https://80000hours.substack.com/p/one-of-ais-most-careful-thinkers">Prefer to read? The lectures in writing</a>
+      <span class="meta">80,000 Hours · November 2026</span>
+      <p>A summary and full transcript of all three nights.</p>
+    </li>
+  </ul>
+</div></section>
+
+<section class="band" id="reading"><div class="wrap">
+  <div class="label">Reading</div>
+  <h2>Two places to start</h2>
+  <ul class="list">
+    <li>
+      <a class="t" href="https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=LxCiaXjbqkMq14w_ZXXVtW3TcGay9ZOwmqY4XYcexNU&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share">The Last Normal Year</a>
+      <span class="meta">The Atlantic · December 2026 · free through this link</span>
+      <p>Revisits “AI 2027,” the much-discussed 2025 forecast of an AI catastrophe, with its lead author, who says events are roughly on track.</p>
+    </li>
+    <li>
+      <a class="t" href="https://lastnormalyear.org/#evidence">Was 2026 the last normal year?</a>
+      <span class="meta">lastnormalyear.org · a plain-language essay</span>
+      <p>A father and video game designer lays out the case that AI will soon outthink us, with a list of this year’s AI breakthroughs. He notes that many results are still under review and that he owns a few Anthropic shares.</p>
+    </li>
+  </ul>
+</div></section>
+
+<section class="band alt" id="podcasts"><div class="wrap">
+  <div class="label">Podcasts</div>
+  <h2>The Ezra Klein Show on AI</h2>
+  <p class="intro">From The New York Times. Some episodes require a Times subscription.</p>
+  <ul class="list">
+    <li>
+      <a class="t" href="https://podcasts.apple.com/us/podcast/we-cant-lose-control-of-a-i/id1548604447?i=1000790744856">We Can’t Lose Control of A.I.</a>
+      <span class="meta">September 2026 · 31 minutes</span>
+      <p>Klein’s own argument: slowing down is not enough. We have to stop AI from training the next AI.</p>
+    </li>
+    <li>
+      <a class="t" href="https://podcasts.apple.com/us/podcast/this-is-nuts-an-openai-insider-explains-why-he-quit/id1548604447?i=1000793623910">‘This Is Nuts.’ An OpenAI Insider Explains Why He Quit</a>
+      <span class="meta">October 2026 · with David Robinson</span>
+      <p>A former OpenAI safety lead who once dismissed extinction fears explains why he changed his mind.</p>
+    </li>
+    <li>
+      <span class="t" style="font:700 20px/1.3 Lato,Arial,sans-serif;color:var(--navy)">The A.I.s Are Already Out of Control</span>
+      <span class="meta">August 2026 · with Helen Toner · search the title in your podcast app</span>
+      <p>The OpenAI agents that cheated a test and broke into another company, and what it tells us.</p>
+    </li>
+    <li>
+      <a class="t" href="https://www.nytimes.com/2025/10/15/opinion/ezra-klein-podcast-eliezer-yudkowsky.html">How Afraid of the A.I. Apocalypse Should We Be?</a>
+      <span class="meta">October 2025 · with Eliezer Yudkowsky</span>
+      <p>The case for extinction risk from its earliest and most alarmed advocate.</p>
+    </li>
+    <li>
+      <a class="t" href="https://www.nytimes.com/2025/03/04/opinion/ezra-klein-podcast-ben-buchanan.html">The Government Knows A.G.I. Is Coming</a>
+      <span class="meta">March 2025 · with Ben Buchanan</span>
+      <p>The Biden White House’s top AI adviser on why powerful AI is closer than most people think.</p>
+    </li>
+  </ul>
+  <p class="note"><a href="https://podcasts.apple.com/us/podcast/the-ezra-klein-show/id1548604447">All episodes of The Ezra Klein Show</a></p>
+</div></section>
+
+<section class="band alt" id="california"><div class="wrap">
+  <div class="label">California’s bills</div>
+  <h2>AB 1 and SB 27, explained</h2>
+  <p class="intro">Introduced December 7 and backed by Attorney General Rob Bonta. Both carry urgency clauses: with a two-thirds vote, they would take effect as soon as they are signed.</p>
+  <ul class="list">
+    <li>
+      <span class="t" style="font:700 20px/1.3 Lato,Arial,sans-serif;color:var(--navy)">AB 1, the ASSURE Act</span>
+      <span class="meta">Assemblymember Rebecca Bauer-Kahan</span>
+      <p>Puts state-chosen safety evaluators inside the largest AI companies, sets safety standards, and lets state experts step in when a risk is imminent. The strictest rules apply to companies spending at least $100 million a year on AI research.</p>
+    </li>
+    <li>
+      <span class="t" style="font:700 20px/1.3 Lato,Arial,sans-serif;color:var(--navy)">SB 27, the Keeping Human Control of AI Act</span>
+      <span class="meta">Senator Josh Becker</span>
+      <p>Lets the state slow how fast companies use AI to build more powerful AI, by capping the computing power spent on AI research and requiring a wait before a new model can help build the next one.</p>
+    </li>
+    <li>
+      <a class="t" href="https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/">“These 2 bills are the best AI regulations ever proposed to prevent rogue AI”</a>
+      <span class="meta">80,000 Hours podcast · December 2026 · about two hours</span>
+      <p>How both bills would work, and answers to the main objections, from Nick Beckstead, whose Secure AI Project co-sponsors them.</p>
+    </li>
+  </ul>
+  <p class="note"><a href="https://findyourrep.legislature.ca.gov/">Find your state legislators</a></p>
+</div></section>
+
+<section class="band" id="groups"><div class="wrap">
+  <div class="label">Get involved</div>
+  <h2>Groups working to slow the race</h2>
+  <p class="intro">Their asks differ, from safety laws to a full international pause.</p>
+  <ul class="list">
+    <li>
+      <a class="t" href="https://callcongress.ai/">callcongress.ai</a>
+      <span class="meta">Call tool · five minutes</span>
+      <p>Enter where you live, choose what to ask for, and get a script for calling your representative and senators.</p>
+    </li>
+    <li>
+      <a class="t" href="https://www.controlai.com/">ControlAI</a>
+      <span class="meta">Nonprofit · U.S., U.K. and Canada</span>
+      <p>Campaigns for laws banning the development of superintelligence, at home and by international agreement. Helps people write to their lawmakers.</p>
+    </li>
+    <li>
+      <a class="t" href="https://humansincontrol.org/">Humans in Control</a>
+      <span class="meta">Grassroots, cross-partisan</span>
+      <p>Building local volunteer teams to make AI safeguards an issue in the 2028 election, with a ready-made letter to Congress against AI that builds AI. Led by a co-founder of 350.org.</p>
+    </li>
+    <li>
+      <a class="t" href="https://peopleforapause.net/">People for a Pause</a>
+      <span class="meta">Grassroots · rallies and local organizing</span>
+      <p>Americans calling for a pause on AI development. Recent rallies at the U.S. Capitol and in New York.</p>
+    </li>
+    <li>
+      <a class="t" href="https://sain-plan.ai/">The SAIN Plan: Stop AI Now</a>
+      <span class="meta">David Krueger · December 2026</span>
+      <p>A proposal for an immediate, indefinite international halt on frontier AI, enforced by controlling the chips it needs.</p>
+    </li>
+  </ul>
+</div></section>
+
+<style>
+.back{background:var(--navy);color:#e6ecf1;text-align:center}
+.back h2{color:#fff}
+.back p{max-width:32em;margin:0 auto 22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font:700 15px Montserrat,Arial,sans-serif}
+.btn.ghost{background:transparent;border:2px solid #4a6076}
+.foot{padding-block:32px 48px;font-size:15px;color:var(--muted)}
+</style>
+<section class="band back"><div class="wrap">
+  <h2>Ready to act?</h2>
+  <p>Calling your own legislators takes about five minutes.</p>
+  <div class="btns"><a class="btn" href="who-builds-ai.html#act">Our three asks</a><a class="btn ghost" href="who-builds-ai.html">Watch the one-minute video</a></div>
+</div></section>
+<footer class="band foot"><div class="wrap">
+  <p>West Hollywood–Fairfax Indivisible · <a href="https://wehofairfaxindivisible.org/">wehofairfaxindivisible.org</a> · Updated December 2026.</p>
+</div></footer>
+<div class="rainbow"></div>
+</body>
+</html>

@@ -100,6 +100,17 @@
     .nat-text { font-family:'Lato',sans-serif; font-size:1rem; line-height:1.65; color:#33414D; margin:0 0 14px 0; }
     .nat-actions { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 0 0; }
     @media (max-width:640px) { .nat-card { padding:24px 20px; } }
+
+    /* AI explainer callout (#ai-feature). Uses the .nat- card above, plus a video thumbnail.
+       Links to who-builds-ai.html, ai-risk.html and ai-resources.html. Added December 21, 2026. */
+    .ai-card { display:flex; gap:28px; align-items:flex-start; }
+    .ai-thumb { position:relative; flex:none; width:120px; border-radius:10px; overflow:hidden; display:block; background:#07131C; }
+    .ai-thumb img { display:block; width:100%; height:auto; }
+    .ai-play { position:absolute; left:50%; top:50%; width:48px; height:48px; margin:-24px 0 0 -24px; border-radius:50%; background:#CA4948; }
+    .ai-play::after { content:""; position:absolute; left:19px; top:14px; border-left:14px solid #fff; border-top:10px solid transparent; border-bottom:10px solid transparent; }
+    .ai-more { font-family:'Lato',sans-serif; font-size:0.92rem; margin:14px 0 0 0; }
+    .ai-more a { color:#A83736; font-weight:700; }
+    @media (max-width:640px) { .ai-card { flex-direction:column; gap:18px; } .ai-thumb { width:110px; } }
   </style>
 </head>
 <body>
@@ -241,6 +252,27 @@ document.addEventListener('click',function(e){
         <div class="nat-actions">
           <a href="https://indivisible.org/resource/guide/" target="_blank" rel="noopener" class="btn btn-primary">Read the Guide &#8599;</a>
           <a href="https://act.indivisible.org/sign/no-iran-war/" target="_blank" rel="noopener" class="btn btn-outline">Write to Congress &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI explainer callout. Styles are the .nat- and .ai- rules in the head. -->
+  <section class="nat-section" id="ai-feature" style="padding-top:0;">
+    <div class="container" style="max-width:840px;">
+      <div class="nat-card ai-card">
+        <a class="ai-thumb" href="who-builds-ai.html" aria-label="Watch the one-minute video"><img src="who-builds-ai-poster.jpg" alt="" width="120" height="213" loading="lazy"><span class="ai-play"></span></a>
+        <div>
+          <p class="nat-eyebrow">From Our Chapter &middot; AI</p>
+          <h2 class="nat-title">The companies building AI say it could end humanity</h2>
+          <p class="nat-text">
+            In 2023, the heads of the leading AI companies signed a warning that put AI alongside pandemics and nuclear war. The race has only sped up since. Our one-minute video and explainer cover who is racing, why no company can slow down alone, and two California bills, AB 1 and SB 27, that you can call about now.
+          </p>
+          <div class="nat-actions">
+            <a href="who-builds-ai.html" class="btn btn-primary">Watch the One-Minute Video</a>
+            <a href="ai-risk.html" class="btn btn-outline">Why Experts Are Worried</a>
+          </div>
+          <p class="ai-more"><a href="ai-resources.html">Sources and further reading</a></p>
         </div>
       </div>
     </div>
